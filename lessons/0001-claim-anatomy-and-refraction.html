@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 1: Anatomy of a Claim &amp; Medical vs. Routine Separation</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+  <main class="page">
+    <nav class="doc-nav">
+      <span><a href="../index.html">&larr; Home</a> &middot; Lesson 0001</span>
+      <span><a href="../reference/claim-anatomy-and-refraction.html">Open Reference Sheet &rarr;</a></span>
+    </nav>
+
+    <p class="eyebrow">Lesson 1 &middot; Optometry Billing &amp; Coding</p>
+    <h1>Anatomy of a Claim &amp; Medical vs. Routine Separation</h1>
+    <p class="subtitle">Before choosing an exam code level, you have to route the visit to the right payer, connect every procedure to its medical necessity, and stop giving away refractions (<code>92015</code>).</p>
+
+    <div class="meta-strip">
+      <span><strong>Time:</strong> ~15 minutes</span>
+      <span><strong>Mission Link:</strong> End-of-exam clinic coding &amp; ethical revenue capture</span>
+      <span><strong>Verified Against:</strong> 2026 AMA CPT, CMS Medicare Part B &amp; NCCI, ICD-10-CM, AOA/AAO</span>
+    </div>
+
+    <div class="callout source">
+      <div class="callout-title">Recommended Primary Sources</div>
+      <p style="margin:0;">Start with the <a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-policy-manual" target="_blank" rel="noopener">CMS Medicare NCCI Policy Manual</a> (Chapter 1 &amp; Chapter 8) and the <a href="https://www.aoa.org" target="_blank" rel="noopener">AOA Billing &amp; Coding Help Desk</a> for authoritative optometry rules.</p>
+    </div>
+
+    <h2>1. The 4-Part Anatomy of a Claim</h2>
+    <p>Every outpatient claim submitted on a CMS-1500 form (or its electronic equivalent, the 837P) answers four concrete questions.<span class="cite">[1]</span> If even one link is sloppy, the claim is denied, underpaid, or flagged in an audit.</p>
+
+    <div class="diagram-grid">
+      <div class="diagram-card">
+        <span class="tag">1. Box 24D</span>
+        <strong>CPT / HCPCS Code</strong>
+        <p><em>What did you do?</em> Each distinct service (exam, refraction, scan, procedure) gets its own line.</p>
+      </div>
+      <div class="diagram-card">
+        <span class="tag">2. Box 24D Suffix</span>
+        <strong>Modifier</strong>
+        <p><em>What changed?</em> Two-character flag explaining billing context (e.g., <code>-GY</code>, <code>-25</code>, <code>-RT/-LT</code>).</p>
+      </div>
+      <div class="diagram-card">
+        <span class="tag">3. Box 21 (A–L)</span>
+        <strong>ICD-10-CM Code</strong>
+        <p><em>Why was care needed?</em> Up to 12 diagnoses labeled <code>A</code>–<code>L</code>; primary visit reason goes in <code>A</code>.</p>
+      </div>
+      <div class="diagram-card">
+        <span class="tag">4. Box 24E</span>
+        <strong>Diagnosis Pointer</strong>
+        <p><em>Which diagnosis justifies this CPT?</em> Maps 1–4 letters (<code>A</code>–<code>L</code>) to each CPT line, primary reason first.</p>
+      </div>
+    </div>
+
+    <p><strong>Clinic trap to drop immediately:</strong> Never leave every CPT line pointing to Diagnosis <code>A</code> by default. If Diagnosis <code>A</code> is ocular hypertension (<code>H40.053</code>) and Diagnosis <code>B</code> is bilateral myopia (<code>H52.13</code>), your medical exam points to <code>A</code>, while your refraction (<code>92015</code>) points to <code>B</code>.<span class="cite">[1]</span> Pointing a refraction to glaucoma or cataract tells the payer's software the test does not match the diagnosis.</p>
+
+    <h2>2. Medical vs. Routine: Follow the Chief Complaint</h2>
+    <p>Students often ask: <em>"Should I bill their vision plan or their medical insurance?"</em> The payer is dictated by the <strong>reason the patient came in</strong> (Chief Complaint) and what you actively evaluate and manage.<span class="cite">[2]</span></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Scenario</th>
+          <th>Primary ICD-10 (Box 21A)</th>
+          <th>Secondary ICD-10s</th>
+          <th>Payer Type</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Routine annual exam; healthy eyes, no new Rx</td>
+          <td><code>Z01.00</code> (without abnormal findings)</td>
+          <td>None</td>
+          <td>Vision plan (or self-pay)</td>
+        </tr>
+        <tr>
+          <td>Routine checkup or blurry vision fixed by glasses/CLs</td>
+          <td><code>Z01.01</code> (with abnormal findings)</td>
+          <td><code>H52.13</code> (myopia), <code>H52.223</code> (astigmatism), <code>H52.4</code> (presbyopia)</td>
+          <td>Vision plan (or self-pay)</td>
+        </tr>
+        <tr>
+          <td>Eye disease, acute symptom (pain, flashes), or systemic risk (diabetes)</td>
+          <td>Medical code (e.g., <code>H25.13</code>, <code>H40.053</code>, <code>E11.9</code>)</td>
+          <td>Co-managed conditions (never put <code>Z01.00</code>/<code>Z01.01</code> primary)</td>
+          <td>Medical insurance</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Notice the subtle rule on <code>Z01.00</code> vs. <code>Z01.01</code>: finding a refractive error counts as an "abnormal finding" for routine exam coding, so you sequence <code>Z01.01</code> first and list the <code>H52.xx</code> refractive codes right behind it.<span class="cite">[2]</span> Conversely, on a medical claim, <code>Z01.00</code>/<code>Z01.01</code> does <em>not</em> belong in Box 21A—your medical condition leads.</p>
+
+    <div class="callout">
+      <div class="callout-title">Clinic Reality Check: Why You Rarely See Z01.01 in Epic, NextGen, or the VA</div>
+      <p style="margin:0;">In VA clinics, providers chart clinical diagnoses (like <code>H52.13</code>) directly because the VA does not bill outside vision plans like VSP. In Epic or NextGen, your clinic's billing scrubber or check-in template often adds <code>Z01.00</code>/<code>Z01.01</code> behind the scenes when a claim goes to a vision plan—or you are mostly seeing medical patients where <code>Z01.01</code> isn't used. On paper and on boards/audits, though, <code>Z01.01</code> + <code>H52.xx</code> is the official ICD-10-CM sequence for a routine exam that uncovers refractive error.</p>
+    </div>
+
+    <h2>3. Refraction (CPT 92015): Stop Leaking Earned Revenue</h2>
+    <p>One of the biggest revenue leaks in school and early-career clinics happens when a patient comes in for a medical problem (cataracts, diabetes, glaucoma) and the doctor performs a manifest refraction to check best-corrected acuity or update glasses—then forgets to code <code>92015</code>.</p>
+
+    <ul>
+      <li><strong>Statutory exclusion under Traditional Medicare:</strong> Under Section 1862(a)(7) of the Social Security Act, Medicare Part B <em>never</em> covers refractions (<code>92015</code> has a Medicare status indicator of <code>N</code> and 0.00 Work RVU), even when performed during a medically necessary exam.<span class="cite">[3]</span></li>
+      <li><strong>NCCI does NOT bundle 92015 into your medical exam:</strong> You can legally report <code>92015</code> on the same date of service as either a comprehensive Eye Visit code (<code>92004</code>/<code>92014</code>) or an office E/M code (<code>99202</code>–<code>99215</code>)—just never report Eye Visit and E/M codes together on the same visit.<span class="cite">[4]</span></li>
+      <li><strong>How to handle payment cleanly (3 real-world situations):</strong>
+        <ul>
+          <li><strong>Situation A — Regular Medicare, patient just pays out-of-pocket (most common):</strong> Traditional Medicare never pays for glasses prescriptions. Tell the patient upfront (a quick written clinic form is good practice) that Medicare does not cover refraction, and collect the refraction fee at checkout. You do <em>not</em> need to send <code>92015</code> to Medicare at all.<span class="cite">[3]</span><br><em>Example:</em> A 72-year-old comes in for a glaucoma check, gets a new glasses Rx, and pays your clinic's $45 refraction fee at the front desk.</li>
+          <li><strong>Situation B — Regular Medicare + secondary plan wants a rejection letter first:</strong> Some patients have a second insurance plan (often from a retired job) that helps pay for glasses <em>only after</em> Medicare officially says "no." In that case, submit <code>92015-GY</code> to Medicare and point it to their glasses code (like <code>H52.13</code>). The <code>-GY</code> tag tells Medicare: "We know you don't cover this by law—please send us the official denial so we can forward it to the second plan."<span class="cite">[3]</span></li>
+          <li><strong>Situation C — Medicare Advantage (Part C):</strong> Part C plans are run by private companies (like Humana or UnitedHealthcare), not traditional government Medicare. Many Part C plans add a built-in routine vision benefit that <em>does</em> pay for <code>92015</code>. Always have the front desk check the patient's plan before charging them cash.<span class="cite">[3]</span></li>
+        </ul>
+      </li>
+    </ul>
+
+    <div class="callout warn">
+      <div class="callout-title">Common Trap: Modifier -25 Does Not Belong on 92015</div>
+      <p style="margin:0;">Modifier <code>-25</code> indicates a significant, separately identifiable E/M or Eye Visit service on the same day as a minor procedure with a 0- or 10-day global period.<span class="cite">[5]</span> Never append <code>-25</code> to <code>92015</code>, and do not append <code>-25</code> to an exam code solely because a refraction was performed.</p>
+    </div>
+
+    <h2>4. Interactive Knowledge Check</h2>
+    <p>Test your recall before tackling the clinical charts. Every option below is calibrated for equal length so only your coding judgment gives the answer away.</p>
+
+    <div class="quiz-block" data-quiz-block>
+      <div class="quiz-card" data-question data-correct-index="1" data-rationale="Diagnosis pointers match each CPT line to the specific condition justifying it. Refraction (92015) evaluates refractive error (B: bilateral myopia), not ocular hypertension (A).">
+        <p class="quiz-prompt">1. Box 21 lists <code>A: H40.053</code> (ocular hypertension, bilateral) and <code>B: H52.13</code> (myopia, bilateral). Which Box 24E pointer belongs on the <code>92015</code> line?</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option">Link diagnosis A only (ocular hypertension)</button>
+          <button type="button" class="quiz-option">Link diagnosis B only (bilateral myopia)</button>
+          <button type="button" class="quiz-option">Link both diagnoses A and B</button>
+          <button type="button" class="quiz-option">Leave Box 24E blank for refraction</button>
+        </div>
+        <div class="quiz-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="quiz-card" data-question data-correct-index="2" data-rationale="For a routine exam where refractive error is discovered, Z01.01 (with abnormal findings) is sequenced first, followed by H52.13.">
+        <p class="quiz-prompt">2. An asymptomatic 24-year-old presents for a routine wellness exam and is found to have bilateral myopia (<code>H52.13</code>). Which ICD-10-CM sequencing is correct?</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option">Z01.00 exam without abnormal findings first</button>
+          <button type="button" class="quiz-option">H52.13 bilateral myopia listed all alone</button>
+          <button type="button" class="quiz-option">Z01.01 exam with abnormal findings first</button>
+          <button type="button" class="quiz-option">H52.13 first, followed by code Z01.00</button>
+        </div>
+        <div class="quiz-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="quiz-card" data-question data-correct-index="3" data-rationale="Modifier -GY flags a statutorily excluded service when Medicare must issue a formal denial (e.g., for secondary insurance), and 92015 points to the refractive error.">
+        <p class="quiz-prompt">3. A Traditional Medicare Part B patient with cataracts requests an official Medicare denial of their refraction (<code>92015</code>) for a secondary plan. What do you submit?</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option">Append modifier -25 to code 92015</button>
+          <button type="button" class="quiz-option">Bundle refraction inside the medical exam</button>
+          <button type="button" class="quiz-option">Point 92015 to the cataract diagnosis</button>
+          <button type="button" class="quiz-option">Submit 92015-GY linked to refractive error</button>
+        </div>
+        <div class="quiz-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="quiz-card" data-question data-correct-index="0" data-rationale="An annual diabetic eye evaluation is a medical encounter (billed to medical insurance), while the requested refraction (92015) is billed separately as a non-covered/vision service.">
+        <p class="quiz-prompt">4. A patient with Type 2 diabetes presents for their annual diabetic retinal exam and also asks for an updated reading glasses Rx. Which billing approach is compliant?</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option">Bill medical exam separately from refraction 92015</button>
+          <button type="button" class="quiz-option">Route everything to vision plan using Z01.01</button>
+          <button type="button" class="quiz-option">Give refraction free so Medicare never audits</button>
+          <button type="button" class="quiz-option">Add modifier -25 onto both exam lines</button>
+        </div>
+        <div class="quiz-feedback" aria-live="polite"></div>
+      </div>
+
+      <p class="quiz-score" data-quiz-score></p>
+    </div>
+
+    <h2>5. Unguided "Chart-to-Claim" Vignettes (Interactive Workbench)</h2>
+    <p>Complete all three vignettes directly below using the EHR-style dropdowns—no heavy typing needed. In Lesson 2 we will master choosing between Eye Visit codes (<code>920xx</code>) and E/M codes (<code>992xx</code>); for today's medical exams, choose from <code>92004</code> (new comprehensive medical eye exam), <code>92014</code> (established comprehensive medical eye exam), <code>Routine Vision Exam</code>, and <code>92015</code> (refraction). When finished, click <strong>Copy Quiz &amp; Vignette Answers</strong> and paste into chat for grading.</p>
+
+    <div class="vignette">
+      <h3>Vignette 1: General Primary Care Clinic</h3>
+      <p>A 22-year-old established clinic patient presents for their annual checkup wanting updated glasses. Ocular and systemic health are completely normal. Manifest refraction reveals bilateral myopia (<code>H52.13</code>) and bilateral regular astigmatism (<code>H52.223</code>) correcting to 20/20 OU. They carry a commercial vision plan.</p>
+      <div data-claim-workbench data-vignette-title="Vignette 1: General Primary Care Clinic" data-diag-slots="3" data-claim-lines="2"></div>
+    </div>
+
+    <div class="vignette">
+      <h3>Vignette 2: Cataract / Anterior Segment Clinic</h3>
+      <p>A 71-year-old new patient covered by Traditional Medicare Part B presents complaining of progressive glare with night driving and blurred distance vision over 6 months. Exam shows bilateral nuclear cataracts (<code>H25.13</code>), bilateral myopia (<code>H52.13</code>), and presbyopia (<code>H52.4</code>). You perform a manifest refraction (<code>92015</code>) showing best-corrected VA of only 20/40 OU due to lens opacity, and you counsel the patient on glare strategies and future surgical timing. The patient does <em>not</em> want a formal Medicare denial for refraction and agrees to pay the clinic directly.</p>
+      <div data-claim-workbench data-vignette-title="Vignette 2: Cataract / Anterior Segment Clinic" data-diag-slots="3" data-claim-lines="2"></div>
+    </div>
+
+    <div class="vignette">
+      <h3>Vignette 3: Ocular Disease / Diabetic Clinic</h3>
+      <p>A 64-year-old established patient with Type 2 diabetes without ocular complications (<code>E11.9</code>) presents for their annual dilated diabetic retinal evaluation. During history they also ask to update their near reading glasses. You perform an established comprehensive medical exam (<code>92014</code>; no retinopathy found) plus a manifest refraction (<code>92015</code>) showing presbyopia (<code>H52.4</code>). The patient has Traditional Medicare Part B and a secondary retiree plan that requires an official Medicare denial before covering refraction.</p>
+      <div data-claim-workbench data-vignette-title="Vignette 3: Ocular Disease / Diabetic Clinic" data-diag-slots="3" data-claim-lines="2"></div>
+    </div>
+
+    <div class="export-bar">
+      <button type="button" id="copy-session-summary" class="export-btn">Copy Quiz &amp; Vignette Answers</button>
+      <span id="copy-status" class="export-status" aria-live="polite"></span>
+      <textarea id="session-summary-preview" class="export-preview" readonly></textarea>
+    </div>
+
+    <script id="workbench-config" type="application/json">
+      {
+        "payers": [
+          { "value": "Vision Plan only", "label": "Vision Plan only (VSP/EyeMed)" },
+          { "value": "Traditional Medicare Part B + Patient Out-of-Pocket", "label": "Traditional Medicare Part B + Patient Out-of-Pocket" },
+          { "value": "Traditional Medicare Part B + Secondary Plan (Denial Requested)", "label": "Traditional Medicare Part B + Secondary Plan (Denial Requested)" }
+        ],
+        "diagnoses": [
+          { "value": "Z01.00 (Routine exam w/o abnormal findings)", "label": "Z01.00 — Routine exam w/o abnormal findings" },
+          { "value": "Z01.01 (Routine exam w/ abnormal findings)", "label": "Z01.01 — Routine exam w/ abnormal findings" },
+          { "value": "H52.13 (Myopia, bilateral)", "label": "H52.13 — Myopia, bilateral" },
+          { "value": "H52.223 (Regular astigmatism, bilateral)", "label": "H52.223 — Regular astigmatism, bilateral" },
+          { "value": "H52.4 (Presbyopia)", "label": "H52.4 — Presbyopia" },
+          { "value": "H25.13 (Age-related nuclear cataract, bilateral)", "label": "H25.13 — Age-related nuclear cataract, bilateral" },
+          { "value": "H40.053 (Ocular hypertension, bilateral)", "label": "H40.053 — Ocular hypertension, bilateral" },
+          { "value": "E11.9 (Type 2 diabetes without complications)", "label": "E11.9 — Type 2 diabetes without complications" }
+        ],
+        "cpts": [
+          { "value": "Routine Vision Exam (Vision Plan)", "label": "Routine Vision Exam (Vision Plan)" },
+          { "value": "92004 (Comprehensive Eye Exam, New)", "label": "92004 — Comprehensive Eye Exam, New" },
+          { "value": "92014 (Comprehensive Eye Exam, Established)", "label": "92014 — Comprehensive Eye Exam, Established" },
+          { "value": "92015 (Refraction)", "label": "92015 — Refraction" }
+        ],
+        "modifiers": [
+          { "value": "None", "label": "No modifier" },
+          { "value": "-GY", "label": "-GY (Statutorily excluded denial)" },
+          { "value": "-GA", "label": "-GA (ABN waiver on file)" },
+          { "value": "-25", "label": "-25 (Significant, separate E/M or Eye Visit)" }
+        ],
+        "lineRoutes": [
+          { "value": "Vision Plan", "label": "Vision Plan" },
+          { "value": "Medicare Part B", "label": "Medicare Part B" },
+          { "value": "Patient Out-of-Pocket", "label": "Patient Out-of-Pocket" },
+          { "value": "Medicare Part B (for denial to Secondary)", "label": "Medicare Part B (for denial to Secondary)" }
+        ]
+      }
+    </script>
+
+    <p style="font-family: var(--sans); font-size: 0.82rem; color: var(--text-muted);">
+      <strong>Sources:</strong>
+      [1] CMS-1500 Claim Form Instructions (Boxes 21 &amp; 24E) &middot;
+      [2] ICD-10-CM 2026 &amp; AOA Routine vs. Medical Guidelines &middot;
+      [3] CMS Social Security Act &sect;1862(a)(7) &amp; Medicare Claims Processing Manual (<code>92015</code> / <code>-GY</code>) &middot;
+      [4] CMS NCCI Policy Manual Ch. 8 &middot;
+      [5] AOA/AAO Modifier <code>-25</code> Guidance.
+    </p>
+
+    <div class="teacher-footer">
+      <strong>Next step:</strong> Click <strong>Copy Quiz &amp; Vignette Answers</strong> above and paste them into chat for review! Feel free to ask any follow-up questions or share a real exam you saw in clinic this week before we move to Lesson 2.
+    </div>
+  </main>
+
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/claim-workbench.js"></script>
+</body>
+</html>

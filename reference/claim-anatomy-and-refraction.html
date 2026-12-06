@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reference: Claim Anatomy, Routing &amp; Refraction (92015)</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+  <main class="page">
+    <nav class="doc-nav">
+      <span><a href="../index.html">&larr; Home</a> &middot; Quick Reference</span>
+      <span><a href="../lessons/0001-claim-anatomy-and-refraction.html">Lesson 1 &rarr;</a></span>
+    </nav>
+
+    <p class="eyebrow">Reference Document &middot; Printable Chairside Cheat Sheet</p>
+    <h1>Claim Anatomy, Medical vs. Routine Routing &amp; Refraction (92015)</h1>
+    <p class="subtitle">Compressed rules verified against 2026 AMA CPT, CMS Medicare Part B, CMS-1500, and AOA/AAO guidance.</p>
+
+    <h2>1. The 4 Claim Building Blocks (CMS-1500)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Component</th>
+          <th>Form Location</th>
+          <th>What It Answers</th>
+          <th>Core Rule</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>CPT / HCPCS Code</strong></td>
+          <td>Box 24D</td>
+          <td><em>What</em> service or test did you perform?</td>
+          <td>Every distinct billable service (exam, refraction, imaging, procedure) gets its own line item.</td>
+        </tr>
+        <tr>
+          <td><strong>Modifier</strong></td>
+          <td>Box 24D (after CPT)</td>
+          <td><em>How</em> or <em>why</em> did billing status/context change?</td>
+          <td>Use only when documentation supports it (e.g., <code>-GY</code> for statutorily excluded denial, <code>-25</code> only on an exam with a separate 0/10-day procedure).</td>
+        </tr>
+        <tr>
+          <td><strong>ICD-10-CM Code</strong></td>
+          <td>Box 21 (Slots A–L)</td>
+          <td><em>Why</em> did the patient need care today?</td>
+          <td>Up to 12 diagnoses labeled <code>A</code>–<code>L</code>. Sequence the primary reason for the visit as <code>A</code>.</td>
+        </tr>
+        <tr>
+          <td><strong>Diagnosis Pointer</strong></td>
+          <td>Box 24E</td>
+          <td>Which diagnosis justifies <em>this specific</em> CPT line?</td>
+          <td>Link 1–4 uppercase letters (<code>A</code>–<code>L</code>) per CPT line, most direct reason first. Never point everything to <code>A</code> out of habit.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. Routine Vision vs. Medical Insurance Routing</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Encounter Type</th>
+          <th>Chief Complaint / Intent</th>
+          <th>Primary ICD-10 (Box 21A)</th>
+          <th>Secondary ICD-10s</th>
+          <th>Target Payer</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Routine (Healthy, No Rx Change)</strong></td>
+          <td>Annual checkup; no ocular disease or new refractive error.</td>
+          <td><code>Z01.00</code> (eyes/vision without abnormal findings)</td>
+          <td>None</td>
+          <td>Vision plan (e.g., VSP, EyeMed) or patient</td>
+        </tr>
+        <tr>
+          <td><strong>Routine (Refractive Error Found)</strong></td>
+          <td>Annual checkup or blurry vision corrected by glasses/CLs.</td>
+          <td><code>Z01.01</code> (eyes/vision with abnormal findings)</td>
+          <td><code>H52.13</code>, <code>H52.223</code>, <code>H52.4</code>, etc.</td>
+          <td>Vision plan or patient</td>
+        </tr>
+        <tr>
+          <td><strong>Medical Encounter</strong></td>
+          <td>Eye disease, injury, acute symptom (pain, flashes), or systemic risk (diabetes).</td>
+          <td>Specific medical code (e.g., <code>H40.053</code>, <code>H25.13</code>, <code>E11.9</code>)</td>
+          <td>Other active medical conditions (never put <code>Z01.00</code>/<code>Z01.01</code> as primary)</td>
+          <td>Medical insurer (Medicare, commercial medical)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>3. Refraction (CPT 92015) Quick Rules</h2>
+    <ul>
+      <li><strong>What it is:</strong> <code>92015</code> — Determination of refractive state (0.00 Work RVU; Medicare status indicator <code>N</code> = Non-covered).</li>
+      <li><strong>Medicare Part B rule:</strong> Statutorily excluded under Social Security Act &sect;1862(a)(7), regardless of whether the visit is medical. Bill the patient directly (written notice is good practice, though an ABN is not strictly mandated for statutorily excluded items).</li>
+      <li><strong>When Medicare requires a denial (e.g., secondary plan):</strong> Submit <code>92015-GY</code> linked to the refractive ICD-10 code (<code>H52.xx</code>), <em>not</em> the cataract or glaucoma diagnosis.</li>
+      <li><strong>Medicare Advantage (Part C):</strong> Some Part C plans add a routine vision benefit that covers <code>92015</code>; check eligibility before collecting cash.</li>
+      <li><strong>Never attach Modifier <code>-25</code> to <code>92015</code>:</strong> Modifier <code>-25</code> only belongs on an E/M or Eye Visit code when performed on the same day as a minor 0/10-day global procedure—never on refraction itself.</li>
+      <li><strong>Do not give it away silently:</strong> Performing a manifest refraction during a medical exam without billing <code>92015</code> (where permitted) leaks earned clinic revenue.</li>
+    </ul>
+  </main>
+</body>
+</html>
