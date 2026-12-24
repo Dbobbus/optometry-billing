@@ -23,3 +23,7 @@ _Avoid_: Bundled exam check, free glasses check
 **Modifier `-GY`**:
 A two-character flag telling Medicare a service (such as `92015`) is statutorily excluded by law so Medicare issues an official denial for a secondary payer.
 _Avoid_: `-GA` (for ABN medical-necessity denials), `-25`
+
+**`Z01.00` / `Z01.01` (Routine Eye Exam Codes)**:
+ICD-10-CM encounter codes used *only* when a patient presents for a routine wellness check (`Z01.00` normal; `Z01.01` with incidental/refractive findings). Never use on medical insurance claims.
+_Avoid_: Primary diagnosis for cataracts, glaucoma, or diabetes visits

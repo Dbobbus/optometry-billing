@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 3: E/M Severity Ladder Practice Lab (992x2–992x5)</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body>
+  <main class="page">
+    <nav class="doc-nav">
+      <span><a href="../index.html">&larr; Home</a> &middot; Lesson 0003</span>
+      <span><a href="../reference/eye-vs-em-2026.html">Open 2026 Cheat Sheet &rarr;</a></span>
+    </nav>
+
+    <p class="eyebrow">Lesson 3 &middot; Hands-On Practice Lab</p>
+    <h1>The E/M Severity Ladder (<code>992x2</code> to <code>992x5</code>)</h1>
+    <p class="subtitle">Train your eye to pick Straightforward, Low, Moderate, or High in 10 seconds—without second-guessing.</p>
+
+    <div class="meta-strip">
+      <span><strong>Time:</strong> ~5 minutes</span>
+      <span><strong>Goal:</strong> Master <code>xxx1</code>–<code>xxx5</code> severity</span>
+      <span><strong>Verified Against:</strong> 2026 AMA CPT &amp; CMS MPFS</span>
+    </div>
+
+    <h2>1. The 5-Rung Ladder (2026 Medicare Office Rates)</h2>
+    <p>Remember: the <strong>4th digit</strong> is New (<code>0</code>) vs. Established (<code>1</code>). The <strong>5th digit</strong> is severity by <strong>MDM (2 of 3 columns)</strong> or <strong>minimum total time</strong>.<span class="cite">[1]</span></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Rung</th>
+          <th>New / Est. Code</th>
+          <th>Approx. 2026 Medicare</th>
+          <th>3-Second Clinic Clue</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1 (Staff)</strong></td>
+          <td><code>99201</code> <em>deleted</em><br><code>99211</code> Est. only</td>
+          <td>Low staff fee</td>
+          <td>Tech/nurse-only visit (no doctor exam or MDM).</td>
+        </tr>
+        <tr>
+          <td><strong>2 (Straightforward)</strong></td>
+          <td><code>99202</code> (15+m)<br><code>99212</code> (10+m)</td>
+          <td>~$75 New<br>~$59 Est.</td>
+          <td><strong>1 tiny, self-limited problem</strong> (resolving subconj heme, mild stye); reassurance/OTC only.</td>
+        </tr>
+        <tr>
+          <td><strong>3 (Low)</strong></td>
+          <td><code>99203</code> (30+m)<br><code>99213</code> (20+m)</td>
+          <td>~$118 New<br>~$95 Est.</td>
+          <td><strong>1 stable chronic</strong> issue, <strong>2 minor</strong> issues, OR <strong>1 simple acute</strong> issue (even with an Rx drop!).</td>
+        </tr>
+        <tr>
+          <td><strong>4 (Moderate)</strong></td>
+          <td><code>99204</code> (45+m)<br><code>99214</code> (30+m)</td>
+          <td>~$177 New<br>~$136 Est.</td>
+          <td><strong>2 of 3 Moderate:</strong> worsening chronic / 2+ stable chronic / uncertain new problem <strong>+</strong> Rx drug mgmt or extra data.</td>
+        </tr>
+        <tr>
+          <td><strong>5 (High)</strong></td>
+          <td><code>99205</code> (60+m)<br><code>99215</code> (40+m)</td>
+          <td>~$237 New<br>~$192 Est.</td>
+          <td><strong>Threat to life or vision</strong> + high-risk decision (acute angle closure, CRAO, immediate ER/hospital transfer).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <div class="callout-title">Fast Mental Shortcut at Wrap-Up</div>
+      <p style="margin:0;">Ask yourself one question first: <em>"Is this tiny/self-limited (<strong>2</strong>), simple/stable (<strong>3</strong>), worsening/multi-chronic/uncertain + Rx (<strong>4</strong>), or an emergency threat to vision/life (<strong>5</strong>)?"</em> Only then double-check: <em>"Did I do all 12 dilated elements where <code>92004</code>/<code>92014</code> pays more than Level 3?"</em></p>
+    </div>
+
+    <h2>2. Rapid-Fire Severity Drill</h2>
+    <div class="quiz-block" data-quiz-block>
+      <div class="quiz-card" data-question data-correct-index="2" data-rationale="One self-limited, painless minor problem with minimal data and OTC/reassurance only is Straightforward MDM -> 99212.">
+        <p class="quiz-prompt">1. Established patient has a painless right subconjunctival hemorrhage (<code>H11.31</code>), no trauma, normal VA/IOP. Reassurance + OTC tears (8 min). Which E/M code?</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option">99211 staff-only visit with no doctor</button>
+          <button type="button" class="quiz-option">99213 low visit for acute issue</button>
+          <button type="button" class="quiz-option">99212 straightforward visit for minor problem</button>
+          <button type="button" class="quiz-option">99214 moderate visit for ocular bleeding</button>
+        </div>
+        <div class="quiz-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="quiz-card" data-question data-correct-index="0" data-rationale="Acute angle-closure glaucoma poses an immediate threat to vision (High Problems) and requires urgent transfer/emergency care (High Risk) -> 99205.">
+        <p class="quiz-prompt">2. New patient arrives with severe pain, halos, nausea, and IOP 52 mmHg from acute angle-closure glaucoma (<code>H40.211</code>). You start emergency drops and arrange immediate ER transfer. Which code?</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option">99205 high MDM threat to vision</button>
+          <button type="button" class="quiz-option">99204 moderate MDM for glaucoma drop</button>
+          <button type="button" class="quiz-option">92004 comprehensive exam with all elements</button>
+          <button type="button" class="quiz-option">99203 low MDM for acute problem</button>
+        </div>
+        <div class="quiz-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="quiz-card" data-question data-correct-index="3" data-rationale="Undiagnosed new painful iridocyclitis with uncertain prognosis (Moderate Problems) plus starting Rx steroid/cycloplegic drops (Moderate Risk) hits 2 of 3 Moderate -> 99204.">
+        <p class="quiz-prompt">3. New patient arrives with painful photophobia and AC cells—new primary iridocyclitis (<code>H20.011</code>). You start Rx prednisolone + homatropine and order uveitis labs. Which code?</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option">99202 straightforward visit for red eye</button>
+          <button type="button" class="quiz-option">99203 low MDM for single complaint</button>
+          <button type="button" class="quiz-option">92002 intermediate eye exam without dilation</button>
+          <button type="button" class="quiz-option">99204 moderate MDM with Rx drops</button>
+        </div>
+        <div class="quiz-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="quiz-card" data-question data-correct-index="1" data-rationale="Two minor/stable problems (healing hordeolum + mild stable dry eye) with OTC care only is Low Problems + Low Risk -> 99213.">
+        <p class="quiz-prompt">4. Established patient returns for a healing right upper eyelid hordeolum (<code>H00.011</code>) plus mild stable dry eye (<code>H04.123</code>). Warm compresses + OTC tears only (12 min). Which code?</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option">99212 straightforward visit for minor lid</button>
+          <button type="button" class="quiz-option">99213 low MDM for two problems</button>
+          <button type="button" class="quiz-option">99214 moderate MDM for chronic eye</button>
+          <button type="button" class="quiz-option">99215 high MDM for multiple issues</button>
+        </div>
+        <div class="quiz-feedback" aria-live="polite"></div>
+      </div>
+
+      <p class="quiz-score" data-quiz-score></p>
+    </div>
+
+    <h2>3. Chart-to-Claim Vignettes (Pick the Exact Level)</h2>
+    <p>Assign payer, ICD-10, CPT, and pointer for both charts, then click <strong>Copy Quiz &amp; Vignette Answers</strong> and paste into chat.</p>
+
+    <div class="vignette">
+      <h3>Vignette 1: Walk-In Red Eye (Established Patient)</h3>
+      <p>A 44-year-old established Medicare Part B patient walks in with a painless bright-red right subconjunctival hemorrhage (<code>H11.31</code>). No trauma, no pain, VA 20/20. Undilated 4-element check. You reassure them and recommend OTC artificial tears only (9 minutes).</p>
+      <div data-claim-workbench data-vignette-title="Vignette 1: Walk-In Subconj Heme (Est.)" data-diag-slots="2" data-claim-lines="1"></div>
+    </div>
+
+    <div class="vignette">
+      <h3>Vignette 2: Acute Angle-Closure Emergency (Established Patient)</h3>
+      <p>A 68-year-old established Medicare Part B patient presents with severe right eye pain, nausea, corneal edema, and IOP 54 mmHg from acute angle-closure glaucoma (<code>H40.211</code>). You start emergency IOP-lowering therapy in-office and coordinate immediate transfer to the ER/glaucoma specialist to prevent permanent vision loss (35 minutes).</p>
+      <div data-claim-workbench data-vignette-title="Vignette 2: Acute Angle-Closure (Est.)" data-diag-slots="2" data-claim-lines="1"></div>
+    </div>
+
+    <div class="export-bar">
+      <button type="button" id="copy-session-summary" class="export-btn">Copy Quiz &amp; Vignette Answers</button>
+      <span id="copy-status" class="export-status" aria-live="polite"></span>
+      <textarea id="session-summary-preview" class="export-preview" readonly></textarea>
+    </div>
+
+    <script id="workbench-config" type="application/json">
+      {
+        "payers": [
+          { "value": "Traditional Medicare Part B", "label": "Traditional Medicare Part B" },
+          { "value": "Vision Plan only", "label": "Vision Plan only (VSP/EyeMed)" }
+        ],
+        "diagnoses": [
+          { "value": "H11.31 (Conjunctival hemorrhage, right eye)", "label": "H11.31 — Conjunctival hemorrhage, right eye" },
+          { "value": "H40.211 (Acute angle-closure glaucoma, right eye)", "label": "H40.211 — Acute angle-closure glaucoma, right eye" },
+          { "value": "H00.011 (Hordeolum externum right upper eyelid)", "label": "H00.011 — Hordeolum externum right upper eyelid" },
+          { "value": "H04.123 (Dry eye syndrome, bilateral)", "label": "H04.123 — Dry eye syndrome, bilateral" },
+          { "value": "Z01.01 (Routine exam w/ abnormal findings)", "label": "Z01.01 — Routine exam w/ abnormal findings" }
+        ],
+        "cpts": [
+          { "value": "99211 (Staff-only, Est.)", "label": "99211 — Staff-only, Est." },
+          { "value": "99202 (New, Level 2 / 15+m)", "label": "99202 — New, Straightforward (~$75)" },
+          { "value": "99212 (Est., Level 2 / 10+m)", "label": "99212 — Est., Straightforward (~$59)" },
+          { "value": "99203 (New, Level 3 / 30+m)", "label": "99203 — New, Low (~$118)" },
+          { "value": "99213 (Est., Level 3 / 20+m)", "label": "99213 — Est., Low (~$95)" },
+          { "value": "99204 (New, Level 4 / 45+m)", "label": "99204 — New, Moderate (~$177)" },
+          { "value": "99214 (Est., Level 4 / 30+m)", "label": "99214 — Est., Moderate (~$136)" },
+          { "value": "99205 (New, Level 5 / 60+m)", "label": "99205 — New, High (~$237)" },
+          { "value": "99215 (Est., Level 5 / 40+m)", "label": "99215 — Est., High (~$192)" },
+          { "value": "92014 (Comprehensive Eye, Est.)", "label": "92014 — Comprehensive Eye, Est. (~$127)" }
+        ],
+        "modifiers": [
+          { "value": "None", "label": "No modifier" },
+          { "value": "-25", "label": "-25 (Significant, separate E/M)" },
+          { "value": "-GY", "label": "-GY (Statutorily excluded denial)" }
+        ],
+        "lineRoutes": [
+          { "value": "Medicare Part B", "label": "Medicare Part B" },
+          { "value": "Patient Out-of-Pocket", "label": "Patient Out-of-Pocket" }
+        ]
+      }
+    </script>
+
+    <p style="font-family: var(--sans); font-size: 0.82rem; color: var(--text-muted);">
+      <strong>Sources:</strong>
+      [1] AMA CPT 2026 E/M Guidelines &amp; CMS 2026 Physician Fee Schedule (CF $33.4009).
+    </p>
+
+    <div class="teacher-footer">
+      <strong>Next step:</strong> Paste your answers here! Once this ladder feels automatic, Lesson 4 moves into <strong>Diagnostic Testing (OCT, Visual Fields, Fundus Photos) &amp; NCCI Bundling</strong>.
+    </div>
+  </main>
+
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/claim-workbench.js"></script>
+</body>
+</html>
